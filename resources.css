@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #94618e;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.navbar {
+  height: 53px;
+  background: black;
+  color: white;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1100;
+}
+
+.logo-color {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links li {
+  list-style: none;
+  display: inline-block;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 10px;
+}
+
+.nav-links a:hover {
+  color: lightblue;
+}
+
+.sidebar {
+  position: fixed;
+  top: 53px;
+  left: 0;
+  width: 280px;
+  height: calc(100vh - 53px);
+  background: #49274a;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  color: #f9e42c;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.content {
+  margin-left: 280px;
+  padding: 100px 60px 60px;
+  min-height: 100vh;
+}
+
+.card-top {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 50px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-top img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.card-top h1 {
+  font-size: 36px;
+}
+
+.card-top p {
+  font-size: 18px;
+}
+
+.card-column-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #F8EEE7;
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  min-height: 220px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  background: #F4DECB;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #2f6f5e;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.card-link:hover {
+  background: #24564a;
+}
+
+.back-btn {
+  display: block;        
+  width: fit-content;    
+  margin: 60px auto 0;   
+  font-size: 16px;
+  padding: 14px 30px;
+}

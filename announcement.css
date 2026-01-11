@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #94618e;
+  color: #333;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  z-index: 1100;
+}
+
+.logo-color {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 280px;
+  height: calc(100vh - 60px);
+  background: #49274a;
+  padding: 30px 20px;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  color: #f9e42c;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.content {
+  margin-left: 280px;
+  padding: 100px 60px 60px;
+  min-height: 100vh;
+}
+
+.card-top {
+  background: #fff;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 50px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card-top img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.card-top h1 {
+  font-size: 36px;
+  color: #2f6f5e;
+}
+
+.card-top p {
+  font-size: 18px;
+  color: #555;
+}
+
+.announcement-card {
+  background: #F8EEE7;
+  padding: 60px 30px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  font-size: 20px;
+  color: #2f6f5e;
+  font-weight: 600;
+}
+
+.announcement-card p {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #555;
+}
+
+.back-btn {
+  display: block;
+  width: fit-content;
+  margin: 50px auto 0;
+  padding: 12px 25px;
+  background: #2f6f5e;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.back-btn:hover {
+  background: #24564a;
+}
